@@ -1,6 +1,5 @@
 # Geothermal-Based Heating and Cooling System for an Urban District in the Netherlands
 
-**Technical Report **
 
 A feasibility study integrating subsurface assessment of the Rotliegend Slochteren reservoir with surface system design for a mixed-use district near the USP (Utrecht region). The recommended development is a single geothermal doublet (BLT-01 producer + a new well USP-01 as injector) augmented with two heat pumps, an absorption chiller, a peaking electric chiller, and Aquifer Thermal Energy Storage (ATES). The system delivers 10.7 MWth of heating and 6.0 MWth of cooling at a Levelized Cost of Energy of €122/MWh (P50; P10–P90 range €100–€148), avoiding approximately 2,600 tCO₂ per year.
 
